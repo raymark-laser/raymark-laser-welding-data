@@ -1,13 +1,13 @@
 {
   "schema_version": "0.1.0",
-  "dataset_version": "0.1.0-draft",
-  "status": "draft_preview_ready_not_published",
+  "dataset_version": "0.1.0",
+  "status": "released",
   "checked_at": "2026-12-15",
-  "released_at": null,
+  "released_at": "2026-12-16",
   "rights_holder": "ООО «РЕЙМАРК ФОТОНИКС»",
   "license": {
     "id": "CC-BY-4.0",
-    "status": "approved_by_anton_2026-12-16",
+    "status": "active",
     "url": "https://creativecommons.org/licenses/by/4.0/"
   },
   "catalog_url": "https://raymark.ru/moskva/apparaty-lazernoj-svarki",
@@ -514,7 +514,7 @@
         "warranty_text": "Блок «Гарантии есть?» (как на карточке)",
         "intended_use": "Описание карточки"
       },
-      "notes": "Антон 16.12.2026 подтвердил, что у SLS-Z 600 есть функция лазерной пайки; карточка сайта (15.12.2026) называет станок лазерной сварки. Не указано на карточке: supply_voltage_v, phases, input_power_max_kw, weight_kg, laser_resource_max_h, скорости сварки."
+      "notes": "RAYMARK 16.12.2026 подтвердил, что у SLS-Z 600 есть функция лазерной пайки; карточка сайта (15.12.2026) называет станок лазерной сварки. Не указано на карточке: supply_voltage_v, phases, input_power_max_kw, weight_kg, laser_resource_max_h, скорости сварки."
     },
     {
       "configuration_id": "sls-pro",
@@ -642,12 +642,5 @@
     }
   ],
   "updated_at": "2026-12-16",
-  "rights_holder_inn": "7733348627",
-  "decisions_16_12_2026": [
-    "Правообладатель — ООО «РЕЙМАРК ФОТОНИКС»; лицензия — CC BY 4.0 (Антон).",
-    "Разрешены все данные карточек, включая поля таблицы Raytools (Антон: «всё, что есть»).",
-    "Колонка 1000 Вт не включается (Антон: «нет»).",
-    "У SLS-Z 600 есть функция лазерной пайки; process обновлён (Антон).",
-    "Данные проверяли, можно публиковать — после предпросмотра (Антон)."
-  ]
+  "rights_holder_inn": "7733348627"
 }
