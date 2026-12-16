@@ -30,6 +30,8 @@
 
 SLS-Standart — лазерная пайка, а не сварка: в `selection.csv` он не входит. У SLS-Z 600 тоже есть функция лазерной пайки (подтверждено RAYMARK 16.12.2026; карточка сайта называет его станком лазерной сварки). Полные характеристики и поле `source_section` — в `data/models.json`.
 
+[Посмотреть аппараты лазерной сварки на сайте RAYMARK](https://raymark.ru/moskva/apparaty-lazernoj-svarki?utm_source=github&utm_medium=referral&utm_campaign=sls_data)
+
 ## Как открыть
 
 ```python
