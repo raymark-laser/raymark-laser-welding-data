@@ -17,20 +17,20 @@
 
 | Исполнение | Процесс | Мощность | Излучатель | Охлаждение |
 |---|---|---|---|---|
-| [SLS Fiber 1500](https://raymark.ru/apparat-ruchnoj-lazernoj-svarki-raymark-sls-fiber) | лазерная сварка | 1500 Вт | BWT, Raycus, Maxphotonics или JPT | водяное |
-| [SLS Fiber 2000](https://raymark.ru/apparat-ruchnoj-lazernoj-svarki-raymark-sls-fiber) | лазерная сварка | 2000 Вт | BWT, Raycus, Maxphotonics или JPT | водяное |
-| [SLS Fiber 3000](https://raymark.ru/apparat-ruchnoj-lazernoj-svarki-raymark-sls-fiber) | лазерная сварка | 3000 Вт | BWT, Raycus, Maxphotonics или JPT | водяное |
-| [SLS Fiber 6 кВт](https://raymark.ru/stanok-ruchnoj-lazernoj-svarki-raymark-sls-fiber-6-kvt) | лазерная сварка | 6000 Вт | BWT, Raycus, Maxphotonics или JPT | водяное |
-| [SLS Fiber Z](https://raymark.ru/stanok-avtomaticheskoj-lazernoj-svarki-raymark-sls-fiber-z) | лазерная сварка | 1000–3000 Вт | иттербиевый волоконный | водяное |
-| [SLS-Z 200](https://raymark.ru/stanok-lazernoy-svarki-metalla-raymark-sls-z) | лазерная сварка | 200 Вт | YAG | водяное |
-| [SLS-Z 400](https://raymark.ru/stanok-lazernoy-svarki-metalla-raymark-sls-z) | лазерная сварка | 400 Вт | YAG | водяное |
-| [SLS-Z 600](https://raymark.ru/stanok-lazernoy-svarki-metalla-raymark-sls-z-600) | лазерная сварка и лазерная пайка | 600 Вт | YAG | водяное |
-| [SLS-Pro](https://raymark.ru/ustanovka-lazernoj-svarki-metalla-raymark-sls-pro) | лазерная сварка | 50–200 Вт | YAG | водяное |
-| [SLS-Standart](https://raymark.ru/apparat-lazernoj-pajki-raymark-sls-standart) | лазерная пайка | 200 Вт | YAG | водяное |
+| [SLS Fiber 1500](https://raymark.ru/apparat-ruchnoj-lazernoj-svarki-raymark-sls-fiber?utm_source=github&utm_medium=referral&utm_campaign=sls_data&utm_content=readme_sls-fiber-1500) | лазерная сварка | 1500 Вт | BWT, Raycus, Maxphotonics или JPT | водяное |
+| [SLS Fiber 2000](https://raymark.ru/apparat-ruchnoj-lazernoj-svarki-raymark-sls-fiber?utm_source=github&utm_medium=referral&utm_campaign=sls_data&utm_content=readme_sls-fiber-2000) | лазерная сварка | 2000 Вт | BWT, Raycus, Maxphotonics или JPT | водяное |
+| [SLS Fiber 3000](https://raymark.ru/apparat-ruchnoj-lazernoj-svarki-raymark-sls-fiber?utm_source=github&utm_medium=referral&utm_campaign=sls_data&utm_content=readme_sls-fiber-3000) | лазерная сварка | 3000 Вт | BWT, Raycus, Maxphotonics или JPT | водяное |
+| [SLS Fiber 6 кВт](https://raymark.ru/stanok-ruchnoj-lazernoj-svarki-raymark-sls-fiber-6-kvt?utm_source=github&utm_medium=referral&utm_campaign=sls_data&utm_content=readme_sls-fiber-6000) | лазерная сварка | 6000 Вт | BWT, Raycus, Maxphotonics или JPT | водяное |
+| [SLS Fiber Z](https://raymark.ru/stanok-avtomaticheskoj-lazernoj-svarki-raymark-sls-fiber-z?utm_source=github&utm_medium=referral&utm_campaign=sls_data&utm_content=readme_sls-fiber-z) | лазерная сварка | 1000–3000 Вт | иттербиевый волоконный | водяное |
+| [SLS-Z 200](https://raymark.ru/stanok-lazernoy-svarki-metalla-raymark-sls-z?utm_source=github&utm_medium=referral&utm_campaign=sls_data&utm_content=readme_sls-z-200) | лазерная сварка | 200 Вт | YAG | водяное |
+| [SLS-Z 400](https://raymark.ru/stanok-lazernoy-svarki-metalla-raymark-sls-z?utm_source=github&utm_medium=referral&utm_campaign=sls_data&utm_content=readme_sls-z-400) | лазерная сварка | 400 Вт | YAG | водяное |
+| [SLS-Z 600](https://raymark.ru/stanok-lazernoy-svarki-metalla-raymark-sls-z-600?utm_source=github&utm_medium=referral&utm_campaign=sls_data&utm_content=readme_sls-z-600) | лазерная сварка и лазерная пайка | 600 Вт | YAG | водяное |
+| [SLS-Pro](https://raymark.ru/ustanovka-lazernoj-svarki-metalla-raymark-sls-pro?utm_source=github&utm_medium=referral&utm_campaign=sls_data&utm_content=readme_sls-pro) | лазерная сварка | 50–200 Вт | YAG | водяное |
+| [SLS-Standart](https://raymark.ru/apparat-lazernoj-pajki-raymark-sls-standart?utm_source=github&utm_medium=referral&utm_campaign=sls_data&utm_content=readme_sls-standart-200) | лазерная пайка | 200 Вт | YAG | водяное |
 
 SLS-Standart — лазерная пайка, а не сварка: в `selection.csv` он не входит. У SLS-Z 600 тоже есть функция лазерной пайки (подтверждено RAYMARK 16.12.2026; карточка сайта называет его станком лазерной сварки). Полные характеристики и поле `source_section` — в `data/models.json`.
 
-[Посмотреть аппараты лазерной сварки на сайте RAYMARK](https://raymark.ru/moskva/apparaty-lazernoj-svarki?utm_source=github&utm_medium=referral&utm_campaign=sls_data)
+[Посмотреть аппараты лазерной сварки на сайте RAYMARK](https://raymark.ru/moskva/apparaty-lazernoj-svarki?utm_source=github&utm_medium=referral&utm_campaign=sls_data&utm_content=readme_catalog_top)
 
 ## Как открыть
 
@@ -61,7 +61,7 @@ CSV — UTF-8, разделитель — запятая, десятичная �
 
 ## Ограничения
 
-- Цены, наличие, сроки поставки, отзывы и клиентские данные в набор не входят. Актуальные цена и наличие — на карточке модели и в сводной таблице хаба: https://raymark.ru/moskva/apparaty-lazernoj-svarki.
+- Цены, наличие, сроки поставки, отзывы и клиентские данные в набор не входят. Актуальные цена и наличие — на карточке модели и в сводной таблице хаба: https://raymark.ru/moskva/apparaty-lazernoj-svarki?utm_source=github&utm_medium=referral&utm_campaign=sls_data&utm_content=readme_catalog_details.
 - Режимы SLS Fiber 1500/2000/3000 нельзя переносить на другую мощность без подтверждения. Для SLS Fiber 6 кВт, SLS Fiber Z, SLS-Z, SLS-Pro, SLS-Standart таблиц режимов на карточках нет; выдумывать или интерполировать их нельзя.
 - `thickness_mm` — толщина материала, не глубина провара. `weld_depth_max_mm` в `models.json` — отдельное значение из характеристик.
 - В источнике есть расхождение по частоте импульсов SLS Fiber: 5000 Гц в таблице характеристик и 2000 Гц в тексте под таблицей режимов. До ответа инженера не считайте одно значение окончательным.
